@@ -49,7 +49,7 @@ Requires macOS on Apple Silicon (the `zsh/.zsh_platform_path` file has a Linux
 branch too, but see *Not included*).
 
 ```sh
-git clone <this repo> ~/Projects/macos-keyboard-setup
+git clone https://github.com/iva-zhu/macos-keyboard-setup ~/Projects/macos-keyboard-setup
 cd ~/Projects/macos-keyboard-setup
 ./install.sh
 ```
